@@ -10,6 +10,7 @@ export { toZod } from "./util.js";
 export * as regexes from "./regexes.js";
 export * as locales from "../locales/index.js";
 export * from "./registries.js";
+export * from "./metadata-merge.js";
 export * from "./doc.js";
 export * from "./compile.js";
 export * from "./api.js";
